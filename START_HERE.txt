@@ -1,0 +1,58 @@
+╔═══════════════════════════════════════════════════════════════╗
+║   RAGmind - Quick Upload Guide                                ║
+╚═══════════════════════════════════════════════════════════════╝
+
+YOUR GITHUB USERNAME: AnuragGadduge
+REPOSITORY URL: https://github.com/AnuragGadduge/ragmind.git
+
+═══════════════════════════════════════════════════════════════════
+📋 STEP 1: Create Repository (Do This First!)
+═══════════════════════════════════════════════════════════════════
+
+1. Open: https://github.com/new
+2. Repository name: ragmind
+3. Description: Your Intelligent Task Companion - Advanced Todo App
+4. Make it PUBLIC
+5. LEAVE ALL BOXES UNCHECKED
+6. Click "Create repository"
+
+═══════════════════════════════════════════════════════════════════
+📋 STEP 2: Push Your Code
+═══════════════════════════════════════════════════════════════════
+
+In PowerShell (this directory), run:
+
+   git push -u origin main
+
+If asked for username: AnuragGadduge
+If asked for password: Use Personal Access Token
+
+═══════════════════════════════════════════════════════════════════
+🔐 Need Personal Access Token?
+═══════════════════════════════════════════════════════════════════
+
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token" → "Generate new token (classic)"
+3. Name: "RAGmind Upload"
+4. Select: repo (all checkboxes)
+5. Click "Generate token"
+6. Copy the token and use it as your password
+
+═══════════════════════════════════════════════════════════════════
+✅ After Upload
+═══════════════════════════════════════════════════════════════════
+
+Your project will be live at:
+   https://github.com/AnuragGadduge/ragmind
+
+Enable GitHub Pages to host it online:
+   https://github.com/AnuragGadduge/ragmind/settings/pages
+   Source: main branch
+
+Then your app will be at:
+   https://AnuragGadduge.github.io/ragmind/
+
+═══════════════════════════════════════════════════════════════════
+
+That's it! Your RAGmind is ready to share! 🎉
+
