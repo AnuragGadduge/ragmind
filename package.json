@@ -1,0 +1,19 @@
+{
+  "name": "todo-list-app",
+  "version": "1.0.0",
+  "description": "Advanced To-Do List App with location-based reminders",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "todo",
+    "task",
+    "location",
+    "reminder"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
